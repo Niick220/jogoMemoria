@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🧠 Jogo da Memória - HTML, CSS e JS</title>
+  <link rel="stylesheet" href="jogoMemoria.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🧠 Jogo da Memória - HTML, CSS e JS</h1>
+    <p>Combine os conceitos com seus significados! 💡</p>
+
+    <div class="placar">
+      <span>✅ Acertos: <strong id="acertos">0</strong></span>
+      <span>❌ Erros: <strong id="erros">0</strong></span>
+    </div>
+
+    <div class="tabuleiro" id="tabuleiro"></div>
+
+    <div class="final" id="final">
+      <h2>🎉 Parabéns! Você completou o jogo! 🎉</h2>
+      <p>Seu placar final:</p>
+      <p>✅ Acertos: <span id="final-acertos"></span></p>
+      <p>❌ Erros: <span id="final-erros"></span></p>
+      <button onclick="reiniciarJogo()">Jogar novamente</button>
+    </div>
+  </div>
+
+  <script src="jogoMemoria.js"></script>
+</body>
+</html>
